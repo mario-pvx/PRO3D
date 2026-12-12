@@ -1,0 +1,15 @@
+requests
+pandas
+openpyxl
+pyyaml
+numpy
+scikit-learn
+statsmodels
+# joblib kommt mit scikit-learn und steht deshalb nicht extra in dieser Liste.
+fasttext-wheel
+sentence-transformers
+spacy
+matplotlib
+seaborn
+plotly
+# sqlite3 ist Teil der Python-Standardbibliothek und kein pip-Paket.
