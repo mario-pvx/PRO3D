@@ -1,0 +1,30 @@
+# Raster für python iteration.py.
+# 3 Tabellen × 2 Pools × 5 Komponenten × 2 Lags × 8 Felder = 480 Läufe.
+database: data/energy_research.db
+funding_year_from: 2004
+funding_year_to: 2024
+tables:
+  - fasttext
+  - sentence_transformers
+  - spacy
+pool:
+  - mean
+  - median
+n_components:
+  - 1
+  - 2
+  - 3
+  - 4
+  - 5
+lag:
+  - 1
+  - 2
+energy_field:
+  - 1_ENERGY_EFFICIENCY
+  - 2_FOSSIL_FUELS
+  - 3_RENEWABLE_ENERGY
+  - 4_NUCLEAR
+  - 5_HYDROGEN_FUEL_CELLS
+  - 6_POWER_AND_STORAGE
+  - 7_CROSS_CUTTING
+  - 8_UNALLOCATED
