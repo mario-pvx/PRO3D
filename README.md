@@ -129,7 +129,7 @@ nicht eingecheckt.
 ## Prognose
 
 ```bash
-python predict.py --energy-field 1_ENERGY_EFFICIENCY --pool mean --table fasttext --components 2,4 --year 2025
+python predict.py --energy-field 1_ENERGY_EFFICIENCY --pool mean --lag 2 --table fasttext --components 2,4 --year 2025
 ```
 
 Eine Zahl für das Zieljahr, dazu eine Zeile mit den Parametern. Das Lag-Fenster kommt aus
